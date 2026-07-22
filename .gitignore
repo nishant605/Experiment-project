@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment Variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Python Distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# SQLite Databases
+*.sqlite3
+*.db
+
+# Cache
+.cache/
+.mypy_cache/
+.ruff_cache/
+
+# Data (optional)
+# Uncomment if data contains generated or large files
+# data/
+
+# Secrets
+*.pem
+*.key
+*.crt
+
+# Temporary Files
+*.tmp
+*.temp
